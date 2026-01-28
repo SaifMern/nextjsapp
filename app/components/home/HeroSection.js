@@ -55,7 +55,7 @@ export default function HeroSection() {
       >
         <motion.div variants={itemVariants} className="mb-6">
           <span className="inline-block px-4 py-2 rounded-full glass text-sm font-medium">
-            🚀 elcome to the Future of Digital
+             Welcome to the Future of Digital
           </span>
         </motion.div>
 
